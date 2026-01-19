@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints
+
+# Data (Optional: ignore if very large, but Train_data.csv is small enough)
+# data/*.csv
+
+# Environment
+.env
+venv/
+env/
+ .vscode/
+.idea/
